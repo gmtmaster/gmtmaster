@@ -1,16 +1,59 @@
-## Hi there 👋
+# Hi, I'm Adam 👋
 
-<!--
-**gmtmaster/gmtmaster** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Full-stack developer building practical SaaS products and real-world systems.
 
-Here are some ideas to get you started:
+I work mainly with **JavaScript / TypeScript**, building products around **backend logic, APIs, databases and scalable web applications**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎓 Finance & Accounting degree background
+💡 Strong interest in **financial systems, fintech backend architecture and payment infrastructure**
+📈 Also passionate about data-driven thinking, product building and system design
+
+---
+
+## 🛠️ Tech Stack
+
+* JavaScript / TypeScript
+* React / Next.js
+* Node.js
+* PostgreSQL
+* Supabase
+* Tailwind CSS
+* REST APIs
+* Authentication & subscriptions
+* Backend workflows
+
+---
+
+## 🚧 Current Focus
+
+* Backend engineering fundamentals
+* Financial backend systems
+* Payment architectures
+* Scalable SaaS products
+* API design & reliability
+
+---
+
+## 🚀 Projects
+
+### 🔗 Uplinked
+
+Creator monetization platform with subscriptions, analytics, newsletters and creator tools.
+
+### 🍺 BrewNotes
+
+Full-stack brewery management app built around my homebrewing hobby — including fermentation tracking, batch planning, inventory and brewing workflow control.
+
+### 📊 Trading / Financial Models
+
+Python-based statistical market research projects focused on session behaviour, probability models and data analysis.
+
+---
+
+## 🎯 Interests
+
+Fintech • SaaS • Backend systems • Brewing tech • Product architecture
+
+---
+
+## ⚡ Building things that solve real problems.
